@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>No se</title>
+</head>
+<body>
+    <main>
+        <div class="sidebar">
+            <div class="addUserSection" id="addUserSection">
+                <form class="form" id="saveForm">
+                    <h2>Agregar Usuario</h2>
+                    <hr>
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <button class="btnSave" id="btnAddForm" >Guardar Usuario</button>
+                </form>
+            </div>
+            <div class="updateUserSection disabled" id="updateUserSection">
+                <form class="form" id="updateForm">
+                    <h2>Actualizar Usuario</h2>
+                    <hr>
+                    <input type="number" id="idUpdate" name="idUpdate" disabled>
+
+                    <label for="nameUpdate">Nombre:</label>
+                    <input type="text" id="nameUpdate" name="nameUpdate" required>
+                    
+                    <label for="emailUpdate">Correo Electrónico:</label>
+                    <input type="email" id="emailUpdate" name="email" required>
+                    
+                    <button class="btnSave" id="btnUpdateForm" >Guardar Usuario</button>
+                </form>
+            </div>
+        </div>
+        <section>
+            <div class="searchUserSection" id="searchUserSection">
+                <div class="input-group">
+                <label for="search-input"> Ingrese el id </label>
+                <input type="number" id="search-input" class="input-search" placeholder="Buscar contacto por id...">
+                <button id="btnSearch" class="btn-search">Buscar</button>
+            </div>
+            </div>
+            <div class="usersListSection" id="usersListSection">
+                <h2>Lista de Usuarios</h2>
+                <div class="usersContainer" id="usersContainer"></div>
+            </div>
+        </section>
+    </main>
+
+    
+
+    <div class="toast" id="toast"></div>
+    <script src="js/app.js"></script>
+</body>
+</html>
